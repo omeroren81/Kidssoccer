@@ -4,7 +4,7 @@ import json, random
 from datetime import date, timedelta
 from pathlib import Path
 random.seed(7)
-OUT = Path(__file__).parent.parent / "app" / "data" / "matches.json"
+OUT = Path(__file__).parent.parent / "docs" / "data" / "matches.json"
 CLUBS = ["הפועל אלף", "מכבי בית", "בית״ר גימל", "עירוני דלת", "אס הא", "הפועל וו", "מכבי זין", "עירוני חית"]
 LEAGUES = [("ליגת ילדים א׳ דוגמה", "ילדים א", 2013), ("ליגת ילדים ב׳ דוגמה", "ילדים ב", 2014),
            ("ליגת נערים ג׳ דוגמה", "נערים ג", 2012)]

@@ -22,7 +22,7 @@ from urllib.parse import unquote, urlparse
 import requests
 
 HERE = Path(__file__).parent
-OUT = HERE.parent / "app" / "data" / "matches.json"
+OUT = HERE.parent / "docs" / "data" / "matches.json"
 
 # שנתונים -> שכבת גיל (לפי playday.co.il, עונת 2026/27)
 AGE_GROUPS = [
