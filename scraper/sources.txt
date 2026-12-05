@@ -1,0 +1,6 @@
+# כתובת PDF אחת בכל שורה (או נתיב לקובץ מקומי). שורות שמתחילות ב-# מתעלמות.
+# את הכתובות מוצאים בעמוד לוחות המשחקים של מחלקת הנוער באתר ההתאחדות (football.org.il).
+# דוגמאות לכתובות שנמצאו בחיפוש (עונת 2024/25, יש להחליף לעונה הנוכחית):
+https://www.football.org.il/files/lohot games youth/לוח משחקי נערים א דן.pdf
+https://www.football.org.il/files/lohot games youth/לוח משחקי נערים ב דן.pdf
+https://www.football.org.il/files/lohot games youth/לוח משחקי נערים ג שרון.pdf
